@@ -73,7 +73,7 @@ test:
   working-directory: build
 ```
 
-The "build" -> "script" section must create something in "{{prefix}}" or else the build will fail. "{{prefix}}" is "$TEA_PREFIX/example.com/example/v1.0.0".
+The "build" -> "script" section must create something in "{{prefix}}" or else the build will fail. "{{prefix}}" is "$TEA_PREFIX/example.com/v1.0.0".
 
 # Personal Access Token
 
