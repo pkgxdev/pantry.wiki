@@ -81,7 +81,7 @@ Before you can build you need a GitHub PAT if the package.yml script gets versio
 
 ```
 versions:
-  github: user/project/tags
+  github: example.com/example/tags
 ```
 
 This code doesn't require a PAT.
@@ -103,6 +103,16 @@ export GITHUB_TOKEN=ghp_secret
 export TEA_PANTRY_PATH="$PWD/your.pantry"
 ./pantry.core/scripts/build.ts example.com
 ```
+
+When you run pantry.core/scripts/build.ts, tea will create the file $TEA_PREFIX/example.com/src/build.sh. This script creates all of the environment variables needed to build your project. It also contains the code in package.yml, build -> script. If you want to get a REPL with the environment and test things out, just edit the build.sh script and exit before the package.yml stuff runs. You should also comment out some of the "set ..." commands at the top because they'll cause the shell to exit if there's an error.
+
+Then do this.
+
+```
+. /path/to/build.sh
+```
+
+That will change your current environment to match the build environment.
 
 # Test
 
