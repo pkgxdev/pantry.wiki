@@ -1,12 +1,14 @@
 Welcome to the pantry.zero wiki!
 
+# Creating Packages
+
 There are 2 ways of creating packages. You can create your own pantry, or you can contribute a package.
 
-# Create Your Own Pantry
+## Create Your Own Pantry
 
 * Fork [pantry.zero].
 * Rename your fork.
-* Complete [step-by-step] section.
+* Complete [step-by-step](#step-by-step) section.
 
 The packages contained in your fork will be searchable when
 using [tea/cli] itself. Thus decentralizing the upkeep of the open source
@@ -17,11 +19,11 @@ those pantries.
 
 This is not built yet, but it’s a near term goal.
 
-# Contribute a Package
+## Contribute a Package
 
 * Fork [pantry.extra].
 * Create a branch for your new package (`git checkout -b example.com`).
-* Complete [step-by-step] section.
+* Complete [step-by-step](#step-by-step) section.
 * Submit a pull request for your packages. Once they are stable and if otherwise deemed appropriate we will move them to [pantry.core].
 
 # Step-by-step 
