@@ -1,3 +1,89 @@
 Welcome to the pantry.zero wiki!
 
-[Packaging-Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide)
+# Create your own pantry
+
+* Fork [pantry.zero].
+* Rename your fork.
+* Complete [step-by-step] section.
+
+The packages contained in your fork will be searchable when
+using [tea/cli] itself. Thus decentralizing the upkeep of the open source
+package graph.
+
+Forks of specific pantries will also be able to inherit functionality from
+those pantries.
+
+This is not built yet, but it’s a near term goal.
+
+# Contribute a package
+
+* Fork [pantry.extra].
+* Create a branch for your new package (`git checkout -b example.com`).
+* Complete [step-by-step] section.
+* Submit a pull request for your packages. Once they are stable and if otherwise deemed appropriate we will move them to [pantry.core].
+
+# Step-by-step 
+
+Here is an example session starting from scratch. You should replace example.com with the domain of the package and replace "your.pantry" with the name of your pantry (assuming you renamed your fork). If you are in doubt about what domain to use, look at the existing names in pantry.core/projects and pantry.extra/projects.
+
+```sh
+sh <(curl https://tea.xyz)
+mkdir pkgdev
+cd pkgdev
+git clone https://github.com/teaxyz/your.pantry.git
+git clone https://github.com/teaxyz/cli.git
+git clone https://github.com/teaxyz/pantry.core.git
+mkdir your.pantry/projects/example.com
+touch your.pantry/projects/example.com/package.yml
+```
+
+Edit your.pantry.git/projects/example.com/package.yml. More on that below.
+
+```sh
+export TEA_PANTRY_PATH="$PWD/your.pantry.git"
+./pantry.core/scripts/build.ts example.com
+```
+
+# Editing package.yml
+
+The best way to get started is to find an existing package.yml that is as close to what you need and copying it. You've already downloaded pantry.core, download pantry.extra too.
+
+	git clone https://github.com/teaxyz/pantry.core.git
+
+Also check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry.zero/wiki/Structure-of-a-package.yml).
+
+# Test
+
+Packages require a `test` YAML node. This script should thoroughly verify all
+the functionality of the package is working. You can run the test with:
+
+```sh
+pantry.core/scripts/test.ts pkg.com
+```
+
+tea requires all packages be relocatable and cross platform. Our CI will
+verify this for you. You can check locally by moving the installation from
+`~/.tea` to another tea installation (eg. `~/scratch/tea`§ and running the
+test again.
+
+Now make a pull request! We’ll test on all platforms we support in the PR. If
+it passes both CI and review: we’ll merge!
+
+> § `TEA_PREFIX=~/scratch/tea sh <(curl tea.xyz)`
+
+# After Your Contribution
+
+We build “bottles” (tar’d binaries) and upload them to both our centralized
+bottle storage and decentralized [IPFS].
+
+tea automatically builds new releases of packages *as soon as they are
+released* (usually starting the builds within seconds). There is no need to
+submit PRs for updates.
+
+[wiki]: https://github.com/teaxyz/pantry.zero/wiki
+[pantry.core]: https://github.com/teaxyz/pantry.core
+[pantry.extra]: https://github.com/teaxyz/pantry.extra
+[pantry.zero]: https://github.com/teaxyz/pantry.zero
+[tea/cli]: https://github.com/teaxyz/cli
+[PAT]: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+[IPFS]: https://ipfs.tech
