@@ -41,20 +41,24 @@ mkdir your.pantry/projects/example.com
 touch your.pantry/projects/example.com/package.yml
 ```
 
-Edit your.pantry.git/projects/example.com/package.yml. More on that below.
+Edit your.pantry.git/projects/example.com/package.yml.
+
+# Editing package.yml
+
+The best way to get started is to find an existing package.yml that is as close to what you need and copy it. You've already downloaded pantry.core, download pantry.extra too.
+
+	git clone https://github.com/teaxyz/pantry.core.git
+
+Now grep it to see if there's something like what you need. For example, if you're building a python package, grep for python.
+
+Also, check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry.zero/wiki/Structure-of-a-package.yml).
+
+# Build
 
 ```sh
 export TEA_PANTRY_PATH="$PWD/your.pantry.git"
 ./pantry.core/scripts/build.ts example.com
 ```
-
-# Editing package.yml
-
-The best way to get started is to find an existing package.yml that is as close to what you need and copying it. You've already downloaded pantry.core, download pantry.extra too.
-
-	git clone https://github.com/teaxyz/pantry.core.git
-
-Also check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry.zero/wiki/Structure-of-a-package.yml).
 
 # Test
 
