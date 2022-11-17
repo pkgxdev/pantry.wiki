@@ -53,6 +53,28 @@ Now grep it to see if there's something like what you need. For example, if you'
 
 Also, check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry.zero/wiki/Structure-of-a-package.yml).
 
+Here is the simplest package.yml file.
+
+```
+distributable:
+  url: https://github.com/example/example/releases/download/{{version}}/example-{{version}}.tar.gz
+  strip-components: 1
+
+versions:
+  - 1.0.0
+
+build:
+  script: |
+    touch "{{prefix}}"/test
+
+test:
+  script: |
+    ls -l
+  working-directory: build
+```
+
+The "build" -> "script" section must create something in "{{prefix}}" or else the build will fail. "{{prefix}}" is "TEA_PREFIX/example.com/example/v1.0.0".
+
 # Personal Access Token
 
 Before you can build you need a GitHub PAT if the package.yml script gets versions from GitHub. In other words, this code requires a PAT.
