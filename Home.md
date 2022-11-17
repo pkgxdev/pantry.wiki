@@ -57,7 +57,7 @@ Here is the simplest package.yml file.
 
 ```
 distributable:
-  url: https://github.com/example/example/releases/download/{{version}}/example-{{version}}.tar.gz
+  url: https://example.com/download/{{version}}/src.tar.gz
   strip-components: 1
 
 versions:
@@ -65,7 +65,7 @@ versions:
 
 build:
   script: |
-    touch "{{prefix}}"/test
+    touch "{{prefix}}"/example
 
 test:
   script: |
@@ -73,7 +73,7 @@ test:
   working-directory: build
 ```
 
-The "build" -> "script" section must create something in "{{prefix}}" or else the build will fail. "{{prefix}}" is "TEA_PREFIX/example.com/example/v1.0.0".
+The "build" -> "script" section must create something in "{{prefix}}" or else the build will fail. "{{prefix}}" is "$TEA_PREFIX/example.com/example/v1.0.0".
 
 # Personal Access Token
 
