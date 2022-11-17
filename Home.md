@@ -41,7 +41,7 @@ mkdir your.pantry/projects/example.com
 touch your.pantry/projects/example.com/package.yml
 ```
 
-Edit your.pantry.git/projects/example.com/package.yml.
+Edit your.pantry/projects/example.com/package.yml.
 
 # Editing package.yml
 
@@ -56,7 +56,7 @@ Also, check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki
 # Build
 
 ```sh
-export TEA_PANTRY_PATH="$PWD/your.pantry.git"
+export TEA_PANTRY_PATH="$PWD/your.pantry"
 ./pantry.core/scripts/build.ts example.com
 ```
 
