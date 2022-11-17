@@ -88,7 +88,7 @@ This code doesn't require a PAT.
 
 ```
 versions:
-  1.0.0.
+  - 1.0.0.
 ```
 
 Here's the instructions for [creating a (classic) personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token). Then add it to the shell environment like the following.
