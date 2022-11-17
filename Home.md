@@ -53,6 +53,28 @@ Now grep it to see if there's something like what you need. For example, if you'
 
 Also, check out the [Packaging Guide](https://github.com/teaxyz/pantry.zero/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry.zero/wiki/Structure-of-a-package.yml).
 
+# Personal Access Token
+
+Before you can build you need a GitHub PAT if the package.yml script gets versions from GitHub. In other words, this code requires a PAT.
+
+```
+versions:
+  github: user/project/tags
+```
+
+This code doesn't require a PAT.
+
+```
+versions:
+  1.0.0.
+```
+
+Here's the instructions for [creating a (classic) personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token). Then add it to the shell environment like the following.
+
+```
+export GITHUB_TOKEN=ghp_secret
+```
+
 # Build
 
 ```sh
