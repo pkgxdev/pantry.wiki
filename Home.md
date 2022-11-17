@@ -28,13 +28,13 @@ This is not built yet, but it’s a near term goal.
 
 # Step-by-step 
 
-Here is an example session starting from scratch. You should replace example.com with the domain of the package and replace "your.pantry" with the name of your pantry (assuming you renamed your fork). If you are in doubt about what domain to use, look at the existing names in pantry.core/projects and pantry.extra/projects.
+Here is an example session starting from scratch. You should replace "example.com/your.pantry.git" with the url of your pantry (assuming you renamed your fork). You should replace projects/example.com with the domain of the package. If you are in doubt about what domain to use, look at the existing names in pantry.core/projects and pantry.extra/projects. For example, if you were building a package for the product Ansible, you'd use projects/ansible.com because the Ansible product has that domain registered to them. If they don't have a domain for their product, I don't know what you should use.
 
 ```sh
 sh <(curl https://tea.xyz)
 mkdir pkgdev
 cd pkgdev
-git clone https://github.com/teaxyz/your.pantry.git
+git clone https://github.com/example.com/your.pantry.git
 git clone https://github.com/teaxyz/cli.git
 git clone https://github.com/teaxyz/pantry.core.git
 mkdir your.pantry/projects/example.com
