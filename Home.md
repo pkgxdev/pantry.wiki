@@ -1,6 +1,8 @@
 Welcome to the pantry.zero wiki!
 
-# Create your own pantry
+There are 2 ways of creating packages. You can create your own pantry, or you can contribute a package.
+
+# Create Your Own Pantry
 
 * Fork [pantry.zero].
 * Rename your fork.
@@ -15,7 +17,7 @@ those pantries.
 
 This is not built yet, but it’s a near term goal.
 
-# Contribute a package
+# Contribute a Package
 
 * Fork [pantry.extra].
 * Create a branch for your new package (`git checkout -b example.com`).
