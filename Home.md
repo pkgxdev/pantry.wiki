@@ -91,7 +91,9 @@ versions:
   - 1.0.0.
 ```
 
-Here's the instructions for [creating a (classic) personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token). Then add it to the shell environment like the following.
+Here's the instructions for creating a (classic) personal access token. Make sure your token has the "repo" -> "public_repo" permission or else it won't work (you'll get "error: Uncaught (in promise) Error: 404").
+
+Copy the token (it will start with "ghp_") add it to the shell environment like the following.
 
 ```
 export GITHUB_TOKEN=ghp_secret
