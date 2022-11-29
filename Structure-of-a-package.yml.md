@@ -16,6 +16,24 @@ defines a number of mappings usable within a `package.yml` file to prevent
 hard-coding variant values. In particular, every build/runtime dependency is
 also included under the `deps` key, such as `{{deps.invisible-island.net/ncurses.version.major}}`.
 
+The available mappings are as follows.
+
+- deps
+- hw.arch (`aarch64`|`x86-64`)
+- hw.target
+- hw.platform (`darwin`|`linux`|`windows`)
+- hw.concurrency (number of CPU cores)
+- prefix
+- prefix.build
+- prefix.major
+- prefix.marketing (major.minor)
+- prefix.minor
+- prefix.patch
+- prefix.raw
+- prefix.tag
+
+Note: `hw` may be replaced with `host` in the future.
+
 ## `package.yml` keys
 
 ### `distributable`
