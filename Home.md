@@ -1,5 +1,7 @@
 Welcome to the pantry.zero wiki!
 
+If you're new to Tea, please check out the [cli wiki](https://github.com/teaxyz/cli/wiki).
+
 # Creating Packages
 
 There are 2 ways of creating packages. You can create your own pantry, or you can contribute a package.
