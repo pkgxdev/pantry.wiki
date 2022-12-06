@@ -41,7 +41,8 @@ Note: `hw` may be replaced with `host` in the future.
 `distributable` is the key that tells `tea` how to find the sources. Generally,
 it has two sub-keys: `url`, and `strip-components`. The value of `url` tells the
 build script how to find the sources, and generally uses `{{version}}` or
-`{{version.raw}}` to generalize the URL. `strip-components` is _nearly always_
+`{{version.raw}}` to generalize the URL. `{{version}}` is processed and will
+appear in the form x.x.x. `strip-components` is _nearly always_
 `1`, and strips the package name from the unpacked directory structure, as
 expected by the other tools.
 
