@@ -71,7 +71,7 @@ package, relative to the `{{prefix}}`. It is used by `tea -X` to locate executab
 
 ### `dependencies`
 
-An set of run-time dependencies, in `tea` notation: `package-name: semver-string`.
+A set of run-time dependencies, in `tea` notation: `package-name: semver-string`.
 Note that platform- or architecture-specific dependencies can be sub-keyed under
 an appropriate descriptor, such as:
 
