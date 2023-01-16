@@ -122,13 +122,14 @@ with YAML requirements: `VERSION: ${{version}}`.
 
 #### `cores`
 
-An extremely special-use key, this represents the need to use a larger build
+An optional special-use key, this represents the need to use a larger build
 machine for GitHub Actions to successfully complete the linux/x86-64 build.
 Darwin builds seem fine for all packages, so far, and aarch64 builds are
 run on `tea`-owned hardware until GitHub deploys their own runners. At the
 time of this commit, only `deno.land` requires the 4-core builder to complete.
-Valid values are 0, 1, 2 (all of which use the default `ubuntu-latest`), and
-4, 8, 16, which use the larger builders.
+Valid values are 0, 1, 2 (all of which use the default `ubuntu-latest`, and is
+the default behavior if omitted), and 4, 8, 16, which use the larger builders.
+Omit unless strictly necessary.
 
 #### `fixture`
 
