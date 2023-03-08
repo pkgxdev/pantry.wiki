@@ -24,13 +24,13 @@ The available mappings are as follows.
 - hw.platform (`darwin`|`linux`|`windows`)
 - hw.concurrency (number of CPU cores)
 - prefix
-- prefix.build
-- prefix.major
-- prefix.marketing (major.minor)
-- prefix.minor
-- prefix.patch
-- prefix.raw
-- prefix.tag
+- version.build
+- version.major
+- version.marketing (major.minor)
+- version.minor
+- version.patch
+- version.raw
+- version.tag
 
 Note: `hw` may be replaced with `host` in the future.
 
