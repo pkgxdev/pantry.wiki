@@ -92,6 +92,15 @@ dependencies:
     github.com/numactl/numactl: '*'
 ```
 
+### `runtime`
+
+A key to specify run-time specific environment variables, such as:
+```yaml
+runtime:
+  env:
+    FOO: bar
+```
+
 ### `build` and `test`
 
 `build` and `test` function very similarly. They can take a single text string,
