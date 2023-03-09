@@ -60,9 +60,9 @@ Here are useful examples of packages that you can use as a starting point for yo
 
 ## using `deps` variable
 
-https://github.com/teaxyz/pantry.extra/blob/main/projects/aws.amazon.com/cli/package.yml
+[+aws.amazon.com/cli](https://github.com/teaxyz/pantry.extra/blob/main/projects/aws.amazon.com/cli/package.yml)
 
 ## Binary-only packages
 
-https://github.com/teaxyz/pantry.extra/blob/main/projects/bun.sh/package.yml
+[+bun.sh](https://github.com/teaxyz/pantry.extra/blob/main/projects/bun.sh/package.yml)
 
