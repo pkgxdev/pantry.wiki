@@ -1,4 +1,4 @@
-Welcome to the pantry.zero wiki!
+Welcome to the pantry.extra wiki!
 
 If you're new to Tea, please check out the [cli wiki](https://github.com/teaxyz/cli/wiki).
 
