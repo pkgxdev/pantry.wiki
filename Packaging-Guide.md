@@ -23,3 +23,4 @@
 - `vtool -show FILE.dylib` can be useful
 - [https://github.com/Linuxbrew/brew/](https://github.com/Linuxbrew/brew/issues/4) have dealt with a lot of same issues as us
 - https://github.com/macports/macports-ports
+- https://snarky.ca/how-virtual-environments-work
