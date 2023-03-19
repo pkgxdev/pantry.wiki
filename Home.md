@@ -4,7 +4,7 @@ If you're new to Tea, please check out the [cli wiki](https://github.com/teaxyz/
 
 ## Contributing Packages
 
-* Fork [pantry.extra].
+* Fork [pantry].
 * Create a branch for your new package (`git checkout -b example.com`).
 * Complete [step-by-step](#step-by-step) section.
 * Submit a pull request for your packages. Once they are stable and if otherwise deemed appropriate we will move them to [pantry.core].
@@ -135,7 +135,7 @@ submit PRs for updates.
 
 [wiki]: https://github.com/teaxyz/pantry.zero/wiki
 [pantry.core]: https://github.com/teaxyz/pantry.core
-[pantry.extra]: https://github.com/teaxyz/pantry.extra
+[pantry]: https://github.com/teaxyz/pantry
 [pantry.zero]: https://github.com/teaxyz/pantry.zero
 [tea/cli]: https://github.com/teaxyz/cli
 [PAT]: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
