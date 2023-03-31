@@ -1,18 +1,47 @@
-Welcome to the pantry wiki!
+A package is a release of an open source package, built into binaries for the platforms tea supports.
 
-## Contributing Packages
+# Getting started
 
-See the pantry README for up-to-date instructions on getting started packaging.
+Firstly clone the pantry
 
-# Editing package.yml
-
-Now grep it to see if there's something like what you need. For example, if you're building a python package, grep for python.
-
-Also, check out the [Packaging Guide](https://github.com/teaxyz/pantry/wiki/Packaging-Guide) and [package.yml documentation](https://github.com/teaxyz/pantry/wiki/Structure-of-a-package.yml).
-
-Here is the simplest package.yml file:
-
+```sh
+git clone https://github.com/teaxyz/pantry
+cd pantry
 ```
+
+Now you need to create a new `package.yml` in the `./projects` directory, we have a helper:
+
+```sh
+$ pkg init
+# ^^ creates a new “wip” package
+
+# or…
+
+$ pkg init foo.com
+# ^^ creates ./projects/foo.com/package.yml
+```
+
+We name packages after their homepages. If the project has no homepage we name it after
+their `github.com/user/repo`. Add subdirectories if you need namespacing, eg. `gnu.org/wget`.
+
+Firstly we need to create a new `package.yml` entry in your local clone of the pantry.
+
+# Editing your pkg
+
+```sh
+pkg edit
+```
+
+Opens up the `package.yml` for what you are working on in your `$EDITOR`.
+
+* Generally we’d recommend searching the pantry for existing packages that are similar to yours.
+* [Structure of a pkg](https://github.com/teaxyz/pantry/wiki/Structure-of-a-package.yml)
+* [Examples](https://github.com/teaxyz/pantry/wiki/Examples)
+* [Packaging Guide](https://github.com/teaxyz/pantry/wiki/Packaging-Guide)
+
+Here is a simple example `package.yml`:
+
+```yaml
 distributable:
   url: https://example.com/download/{{version}}/src.tar.gz
   strip-components: 1
@@ -23,25 +52,21 @@ versions:
 build:
   script: |
     touch "{{prefix}}"/example
+  # ^^ this script must install something to `{{prefix}}` or the build will be failed!
 
 test:
   script: |
     ls -l
 ```
 
-`build.script` must install something to "{{prefix}}" or else the build will fail. `{{prefix}}` is `$TEA_PREFIX/example.com/v1.0.0`.
-
-# Personal Access Token
-
-If your package grabs version information from GitHub you’ll need a [PAT].
-Either ensure `GITHUB_TOKEN` is set in your environment or `gh auth login` first.
-
 # Building your pkg
 
 ```sh
-cd pantry
-pkg build  # `tea pkg build` if you have no magic installed
+pkg build
 ```
+
+> If your package grabs version information from GitHub you’ll need a [PAT].
+> Either ensure `GITHUB_TOKEN` is set in your environment or `gh auth login` first.
 
 * Downloads the `distributable` to `./srcs`
 * Builds the srcs to `./builds`
