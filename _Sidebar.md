@@ -1,12 +1,12 @@
-# Basics
+### Basics
 * [pkging 101](./)
 * [Structure of a `package.yml`](./Structure-of-a-package.yml)
 * [Packaging Guide](./Packaging-Guide)
 
-# Advanced
+### Advanced
 * [Building for ur Language](./Building-for-Your-Language)
 * [Specifics](./Specifics)
 > ^^ Guides for specific build tools and scenarios
 
-# Appendix
+### Appendix
 * [Examples](./Examples)
