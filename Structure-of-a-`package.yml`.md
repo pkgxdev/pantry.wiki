@@ -1,5 +1,3 @@
-# Structure of a `package.yml`
-
 The `package.yml` file is the core of building new software. They can range from
 the exceedingly simple ([just.systems/package.yml](https://github.com/teaxyz/pantry.extra/blob/main/projects/just.systems/package.yml)),
 to the very, very complicated ([python.org/package.yml](https://github.com/teaxyz/pantry.core/blob/main/projects/python.org/package.yml)),
