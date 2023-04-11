@@ -6,7 +6,7 @@
 - Linux from Scratch is basically a guide to what we do
 [https://www.linuxfromscratch.org/blfs/view/svn/general/gobject-introspection.html](https://www.linuxfromscratch.org/blfs/view/svn/general/gobject-introspection.html)
 - [https://tracker.debian.org/](https://tracker.debian.org/) (old “tracker”: [https://packages.qa.debian.org/](https://packages.qa.debian.org/))
-- [Stripping](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)(http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
+- [Stripping binaries](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
 - [https://www.pkgsrc.org/](https://www.pkgsrc.org/)
 - `vtool -show FILE.dylib` can be useful
 - [https://github.com/Linuxbrew/brew/](https://github.com/Linuxbrew/brew/issues/4) have dealt with a lot of same issues as us
