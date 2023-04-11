@@ -6,7 +6,3 @@
     - Don’t fuck with the innards
     - Rationale: the maintainer will update the innards and your hacks will break
     - Rationale: we don’t know much about the innards: changes will have unforeseen consequences
-
-# Troubleshooting
-
-- Check you are reading the right README. Sometimes projects have already updated the README on GitHub for the *next release*.
