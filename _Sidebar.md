@@ -8,6 +8,7 @@
 * [Specifics](./Specifics)
 > ^^ Guides for specific build tools and scenarios
 * [Resources](./Resources) — links to outside sources that help
+* [Troubleshooting](./Troubleshooting)
 
 ### Appendix
 * [Examples](./Examples)
