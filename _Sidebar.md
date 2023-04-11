@@ -1,7 +1,7 @@
 ### Basics
 * [pkging 101](./)
 * [Structure of a `package.yml`](./Structure-of-a-`package.yml`)
-* [Packaging Guide](./Packaging-Guide)
+* [Packaging Tips](./Packaging-Guide)
 
 ### Advanced
 * [Building for ur Language](./Building-for-Your-Language)
