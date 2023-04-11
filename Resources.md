@@ -13,3 +13,4 @@
 - https://github.com/macports/macports-ports
 - https://snarky.ca/how-virtual-environments-work
 - https://github.com/macports/macports-ports (recipes repo)
+- [the std args `brew` applies to tools](https://github.com/Homebrew/brew/blob/f9e88a864eac87d7b5cd7bc201c225c7d4360f61/Library/Homebrew/formula.rb#L1542)
