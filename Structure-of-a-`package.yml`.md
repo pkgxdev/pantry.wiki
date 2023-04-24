@@ -67,6 +67,19 @@ in [openssl.org/package.yml](https://github.com/teaxyz/pantry.core/blob/main/pro
 `provides` is an array of text keys, listing the binaries provided in the final
 package, relative to the `{{prefix}}`. It is used by `tea -X` to locate executables.
 
+### `platform`
+
+`platform` is an array of text keys. Some packages won't build everywhere, as much as
+we might like them to. This key is a whitelist of available platforms, if the whole gamut
+cannot be covered:
+
+```yaml
+# FIXME: linux/x86-64 has a subtle bug I cannot figure out at the moment
+platform:
+  - darwin
+  - linux/aarch64
+```
+
 ### `interprets`
 
 Used by script interpreters, such as `deno.land`, it contains two subkeys:
