@@ -35,7 +35,7 @@ pkg edit
 Opens up the `package.yml` for what you are working on in your `$EDITOR`.
 
 * Generally we’d recommend searching the pantry for existing packages that are similar to yours.
-* [Structure of a pkg](https://github.com/teaxyz/pantry/wiki/Structure-of-a-package.yml)
+* [Structure of a pkg](https://github.com/teaxyz/pantry/wiki/Structure-of-a-%60package.yml%60)
 * [Examples](https://github.com/teaxyz/pantry/wiki/Examples)
 * [Packaging Guide](https://github.com/teaxyz/pantry/wiki/Packaging-Guide)
 
