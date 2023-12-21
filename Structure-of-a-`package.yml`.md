@@ -1,6 +1,6 @@
 The `package.yml` file is the core of building new software. They can range from
-the exceedingly simple ([just.systems/package.yml](https://github.com/teaxyz/pantry.extra/blob/main/projects/just.systems/package.yml)),
-to the very, very complicated ([python.org/package.yml](https://github.com/teaxyz/pantry.core/blob/main/projects/python.org/package.yml)),
+the exceedingly simple ([just.systems/package.yml](https://github.com/pkgxdev/pantry/blob/main/projects/just.systems/package.yml)),
+to the very, very complicated ([python.org/package.yml](https://github.com/pkgxdev/pantry/blob/main/projects/python.org/package.yml)),
 and everything in between. Generally, they are very simple, as package
 maintainers do a lot internally to simplify building for the benefit of their users.
 
@@ -9,7 +9,7 @@ package.
 
 ## A note about moustaches
 
-[`useMoustaches.ts`](https://github.com/teaxyz/cli/blob/main/src/hooks/useMoustaches.ts)
+[`useMoustaches.ts`](https://github.com/pkgxdev/libpkgx/blob/main/src/hooks/useMoustaches.ts)
 defines a number of mappings usable within a `package.yml` file to prevent
 hard-coding variant values. In particular, every build/runtime dependency is
 also included under the `deps` key, such as `{{deps.invisible-island.net/ncurses.version.major}}`.
@@ -60,12 +60,12 @@ and a version that can parse GitHub releases or tags, as e.g.: `nodejs/node` or
 `python/cpython/tags`. This can be coupled with a `strip` key, which describes
 data to remove from the tag, as in `curl`'s: `strip: /^curl /` Future
 development will likely allow for complex version parsers, as shown in comments
-in [openssl.org/package.yml](https://github.com/teaxyz/pantry.core/blob/main/projects/openssl.org/package.yml).
+in [openssl.org/package.yml](https://github.com/pkgxdev/pantry/blob/main/projects/openssl.org/package.yml).
 
 ### `provides`
 
 `provides` is an array of text keys, listing the binaries provided in the final
-package, relative to the `{{prefix}}`. It is used by `tea -X` to locate executables.
+package, relative to the `{{prefix}}`. It is used by `pkgx -X` to locate executables.
 
 ### `platforms`
 
@@ -90,7 +90,7 @@ Used by script interpreters, such as `deno.land`, it contains two subkeys:
 
 ### `dependencies`
 
-A set of run-time dependencies, in `tea` notation: `package-name: semver-string`.
+A set of run-time dependencies, in `pkgx` notation: `package-name: semver-string`.
 Note that platform- or architecture-specific dependencies can be sub-keyed under
 an appropriate descriptor, such as:
 

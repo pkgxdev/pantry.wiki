@@ -5,19 +5,20 @@ A package is a release of an open source package, built into binaries for the pl
 Firstly clone the pantry
 
 ```sh
-git clone https://github.com/teaxyz/pantry
+git clone https://github.com/pkgxdev/pantry
 cd pantry
+dev 
 ```
 
 Now you need to create a new `package.yml` in the `./projects` directory, we have a helper:
 
 ```sh
-$ pkg init
+$ bk init
 # ^^ creates a new “wip” package
 
 # or…
 
-$ pkg init foo.com
+$ bk init foo.com
 # ^^ creates ./projects/foo.com/package.yml
 ```
 
@@ -29,15 +30,15 @@ Firstly we need to create a new `package.yml` entry in your local clone of the p
 # Editing your pkg
 
 ```sh
-pkg edit
+bk edit
 ```
 
 Opens up the `package.yml` for what you are working on in your `$EDITOR`.
 
 * Generally we’d recommend searching the pantry for existing packages that are similar to yours.
-* [Structure of a pkg](https://github.com/teaxyz/pantry/wiki/Structure-of-a-%60package.yml%60)
-* [Examples](https://github.com/teaxyz/pantry/wiki/Examples)
-* [Packaging Guide](https://github.com/teaxyz/pantry/wiki/Packaging-Guide)
+* [Structure of a pkg](https://github.com/pkgxdev/pantry/wiki/Structure-of-a-%60package.yml%60)
+* [Examples](https://github.com/pkgxdev/pantry/wiki/Examples)
+* [Packaging Guide](https://github.com/pkgxdev/pantry/wiki/Packaging-Guide)
 
 Here is a simple example `package.yml`:
 
@@ -62,7 +63,7 @@ test:
 # Building your pkg
 
 ```sh
-pkg build
+bk build
 ```
 
 > If your package grabs version information from GitHub you’ll need a [PAT].
@@ -70,21 +71,21 @@ pkg build
 
 * Downloads the `distributable` to `./srcs`
 * Builds the srcs to `./builds`
-     * Builds run via a script called `pkg.com+platform/xyz.tea.build.sh`
-     * Successive runs of `pkg build` do *not* clean first!†
-* You can use docker to run the build on Linux with `pkg -L build`
+     * Builds run via a script called `pkgx.com/pkg.com+platform/dev.pkgx.build.sh`
+     * Successive runs of `bk build` do *not* clean first!†
+* You can use docker to run the build on Linux with `bk -L build`
 
 > †  We do this because it usually makes the successive builds faster and it makes debugging builds easier.
 
 # Troubleshooting the build
 
-* Usually it's easiest to just edit the `package.yml` and re-run `pkg build`
-* However you can step into the `./builds/pkg.com+platform` and:
-    * edit `xyz.tea.build.sh` and run it yourself
+* Usually it's easiest to just edit the `package.yml` and re-run `bk build`
+* However you can step into the `./builds/pkg.com/pkg.com+platform` and:
+    * edit `dev.pkgx.build.sh` and run it yourself
     * try out build commands yourself, eg. `./configure --help`
 
 > TIP: If you need to create the env of the pkg then step into the build directory, edit the build script
-> and remove everything but the `export` commands, then source it (`source xyz.tea.build.sh`)
+> and remove everything but the `export` commands, then source it (`source dev.pkgx.build.sh`)
 
 # Testing your pkg
 
@@ -92,7 +93,7 @@ Our CI/CD infra requires a `test` YAML node. This script should thoroughly verif
 the functionality of the package is working. You can run the test with:
 
 ```sh
-pkg test
+bk test
 ```
 
 
@@ -106,10 +107,10 @@ We prefer you make the package work on all platforms but if it doesn’t we’ll
 
 We require all packages be relocatable.
 Our CI will verify this for you. You can check locally by moving the installation from
-`~/.tea` to another tea installation (eg. `~/scratch/tea`§ and running the
+`~/.pkgx` to another tea installation (eg. `~/scratch/pkgx`§ and running the
 test again.
 
-> § `TEA_PREFIX=~/scratch/tea sh <(curl tea.xyz)`
+> § `PKGX_PREFIX=~/scratch/pkgx sh <(curl pkgx.sh)`
 
 
 
@@ -122,6 +123,5 @@ tea automatically builds new releases of packages *as soon as they are
 released* (usually starting the builds within seconds). There is no need to
 submit PRs for updates.
 
-[pantry]: https://github.com/teaxyz/pantry
-[tea/cli]: https://github.com/teaxyz/cli
-[PAT]: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+[pantry]: https://github.com/pkgx/pantry
+[pkgx]: https://github.com/pkgx/pkgx
